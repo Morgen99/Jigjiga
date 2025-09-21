@@ -1,0 +1,30 @@
+[
+  {
+    "id": "21829e95-77e6-428c-9806-048fe325736c",
+    "senderId": "21628071-fb68-4755-8e83-c6805da1ac40",
+    "senderUsername": "zaki",
+    "message": "salaan lacaso",
+    "timestamp": "2025-09-21T01:49:49.380Z"
+  },
+  {
+    "id": "1bb50054-c770-426f-bafe-74162d3977f5",
+    "senderId": "92dbe6c8-5ea8-4007-bf39-9e256f642c31",
+    "senderUsername": "lacaso",
+    "message": "haa",
+    "timestamp": "2025-09-21T01:50:07.134Z"
+  },
+  {
+    "id": "f42481b0-9d2c-4e7b-8b8f-cf00d87936a8",
+    "senderId": "21628071-fb68-4755-8e83-c6805da1ac40",
+    "senderUsername": "zaki",
+    "message": "sidee tahay maanta",
+    "timestamp": "2025-09-21T01:50:13.864Z"
+  },
+  {
+    "id": "2da52d08-2432-43e2-9e53-b658e0ca3952",
+    "senderId": "92dbe6c8-5ea8-4007-bf39-9e256f642c31",
+    "senderUsername": "lacaso",
+    "message": "waan wanaagsanahay",
+    "timestamp": "2025-09-21T01:50:20.931Z"
+  }
+]
